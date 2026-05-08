@@ -1,0 +1,2 @@
+apple | fruit | yes | 3.00
+banana | fruit | yes | 1.50
